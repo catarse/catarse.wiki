@@ -1,3 +1,7 @@
+# Test, test, test
+
+* We need to write a lot of specs, since I've been weak and gave up to rush. I've started the project using real good BDD and then lost it :( now is the time to regain control!
+
 # Internationalization
 
 * Use I18n for every bit of text on the app.
