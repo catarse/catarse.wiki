@@ -2,8 +2,6 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 
 [[Getting started]]
 
-[[How to create a site powered by Catarse]]
-
 [[Roadmap]]
 
 [[Sites using Catarse]]
