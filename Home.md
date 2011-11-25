@@ -6,4 +6,4 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 
 [[Roadmap]]
 
-[[Sites powered by Catarse]]
+[[Sites using Catarse]]
