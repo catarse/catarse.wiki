@@ -4,4 +4,4 @@ Check it on [[http://www.tuxtilt.com/catarse-plataforma-de-crowdfunding-open-sou
 
 Thanks a lot to Relsi for the post and for adventuring into undocumented lands :)
 
-Anyone willing to translate it to English?
+And it has been translated to english: [[https://github.com/danielweinmann/catarse/wiki/Getting-Started---english-version]]
