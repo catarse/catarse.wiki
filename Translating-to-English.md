@@ -1,0 +1,20 @@
+This page documents the steps to get Catarse up and going in English. Maybe there should be a separate branch for this?
+
+Update config/initializers/locale.rb to say: 
+
+I18n.default_locale = :en
+
+There are several files that contain Portugese text. These will need to be translated by hand. They include:
+
+1. app/views/projects/backers/_anonymous_warning.pt.html.slim
+1. app/views/projects/backers/_back-text.pt.html.slim
+1. app/views/projects/_formatting_tips.pt.html.haml
+1. app/views/static/_guidelines_text.pt.html.haml
+1. app/views/static/_how_it_works.pt.html.haml
+1. app/views/static/_more_tips.pt.html.haml
+1. app/views/static/faq.pt.html.haml
+1. app/views/static/privacy.pt.html.haml
+1. app/views/static/terms.pt.html.haml
+
+
+
