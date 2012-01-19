@@ -18,5 +18,5 @@ There are several files that contain Portugese text. These will need to be trans
 1. app/views/static/privacy.pt.html.haml
 1. app/views/static/terms.pt.html.haml
 
-
+We are planning to use some kind of CMS manager to handle text like **faq**, **privacy** and **terms** (probably others), that will change for almost all sites using this app. Probably the best option is something that we can integrate to catarse code and can handle different translations
 
