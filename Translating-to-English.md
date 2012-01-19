@@ -4,6 +4,8 @@ Update config/initializers/locale.rb to say:
 
 I18n.default_locale = :en
 
+You will want to re-start your Rails server and clear your browser cookies after making this change.
+
 There are several files that contain Portugese text. These will need to be translated by hand. They include:
 
 1. app/views/projects/backers/_anonymous_warning.pt.html.slim
