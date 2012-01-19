@@ -2,6 +2,10 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 
 [[Getting started]]
 
+[[Configurations table]]
+
+[[Translating to English]]
+
 [[Roadmap]]
 
 [[Sites using Catarse]]
