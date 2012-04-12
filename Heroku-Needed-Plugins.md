@@ -1,15 +1,14 @@
 This are the plugins needed to set and configure on Heroku to run Catarse.
 
-Cron - Used to run rake.cron everyday to check not finished projects but marked with can_finish.  
-https://devcenter.heroku.com/articles/cron
+[Cron](https://devcenter.heroku.com/articles/cron)- Used to run rake.cron everyday to check not finished projects but marked with can_finish.  
 
-Sendgrip - Used for transactions emails.
-https://devcenter.heroku.com/articles/sendgrid
+[Sendgrip](https://devcenter.heroku.com/articles/sendgrid) - Used for transactions emails.
 
-ZenigoDNS - For domain name handling.
-https://devcenter.heroku.com/articles/zerigo_dns
-or Custom Domains configuration (not really a plugin) - For domain name handling.
-https://devcenter.heroku.com/articles/custom-domains
+[ZenigoDNS](https://devcenter.heroku.com/articles/zerigo_dns) - For domain name handling.
+or [Custom Domains configuration](https://devcenter.heroku.com/articles/custom-domains) (not really a plugin) 
+
+
+
 
 
 
