@@ -4,6 +4,8 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 
 [[Configurations table]]
 
+[[Heroku Needed Plugins]]
+
 [[Translating to English]]
 
 [[Roadmap]]
