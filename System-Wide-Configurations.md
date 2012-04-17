@@ -1,4 +1,5 @@
-.
+## Heroku Needed Plugins
+[[Heroku Needed Plugins]]
 
 ## Login applications
 Facebook, Gmail, Orkut, Twitter, Yahoo, LinkedIn, GitHub
