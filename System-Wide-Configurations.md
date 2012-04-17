@@ -1,4 +1,3 @@
-
 ## Heroku Needed Plugins
 [[Heroku Needed Plugins]]
 
@@ -20,7 +19,7 @@ Configuration.create :name => 'paypal_password', :value => "paypal password"
 
 Configuration.create :name => 'paypal_signature', :value => "paypal signature"
 
-[MoIp](http://site.moip.com.br/)  (only in Brasil)
+[MoIp](http://site.moip.com.br/)  (only in Brazil)
 
 To configure moip we need to go to the console (rails -c), and issue the command:
 
