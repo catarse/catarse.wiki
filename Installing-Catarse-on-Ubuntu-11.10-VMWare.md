@@ -1,0 +1,131 @@
+Here's a complete breakdown of Installing Catarse on Ubuntu 11.10 using a VMWare Fusion on Mac OSX Lion. This installation has been tested a few times with several blank VMWare Ubuntu VM's while creating this post. This may or may not work on other versions of Ubuntu or Debian. Your mileage will vary.
+
+## Download and Install Ubuntu
+* Download a Ubuntu i386 .iso from [http://www.ubuntu.com/download/ubuntu/download](http://www.ubuntu.com/download/ubuntu/download)
+* Install and fire up your Ubuntu 11.10 VM in VMWare - I've used the basic settings: 1GB RAM and 20GB Hardrive. I'd share the desktop and home folder too.
+* Login and open Terminal
+* Edit "Profile Preferences"
+* Click Title and Command Tab at top and check  
+`Run command as login shell`
+* Close Profile Preferences
+
+## Update Ubuntu and Install Ruby & RVM with Dependencies:
+* Update Ubuntu   
+`sudo apt-get update`
+* Upgrade Ubuntu   
+`sudo apt-get upgrade`
+* Install Ruby and RVM essential dependencies:  
+`sudo apt-get install curl build-essential libssl-dev zlib1g zlib1g-dev imagemagick libmagickwand-dev rubygems postgresql openssl libreadline6 libreadline6-dev git-core libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`
+* Download and install RVM and Rails:  
+`curl -L get.rvm.io | bash -s stable --rails`  
+`source ~/.rvm/scripts/rvm`  
+* _NOTE: RVM will install version 1.93+ - You MUST type source ~/.rvm/scripts/rvm in EVERY terminal instance to use RVM_ 
+* Install Ruby version to match Catarse script:  
+`rvm install ruby-1.9.2-p290`
+* Use ruby-1.9.2-p290 as default:  
+`rvm use ruby-1.9.2-p290 --default`
+
+## Install and Configure Catarse
+* Download Catarse:  
+`git clone https://github.com/danielweinmann/catarse.git` (for master)
+`git clone https://github.com/danielweinmann/catarse.git develop` (for alternate branch - here 'develop' branch)
+* Enter into Catarse directory:  
+`cd catarse` (or alternate branch)
+* A notice will come up: **Do you wish to trust this .rvmrc file? (~/catarse/.rvmrc)**  
+`yes`
+* Create Catarse Gemset:  
+`rvm gemset create catarse`
+* Install the PostgreSQL gem:  
+`gem install pg`
+* Copy database settings to new .yml file:  
+`cd config`  
+`cp database.sample.yml database.yml`
+* Edit the new .yml file:  
+`sudo nano database.yml`
+* Change the database entires:  
+    adapter: postgresql  
+    encoding: utf-8  
+    database: catarse_development  
+    pool: 5  
+    username: current-catarse-username  
+    password: 'database_user_password'  
+    host: localhost  
+    port: 5432  
+* _NOTE: Remember the database name, current-catarse-username and password that you entered!!_
+
+## Install and Setup PostgreSQL Database:  
+* Create PostgreSQL Database User:  
+`sudo -u postgres createuser -D -P your-current-catarse-username`  
+Enter password TWICE | Yes to SuperUser
+* Create Database:  
+`sudo -u postgres createdb -O your-current-catarse-username your-database` (catarse_development)
+* Change DB Hash:  
+`cd /`  
+`sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
+* Change this line only:  
+`local  all   all  peer`
+To this:  
+`local  all   all  md5`  
+* Restart PostgreSQL:  
+`sudo service postgresql restart`
+* Check login:  
+`psql -d your-database -U your-current-catarse-username -W`  
+Enter PASSWORD  
+If you are logged into the PostgreSQL prompt, you are connected!
+* Quit PostgreSQL:  
+type:`\q`  
+
+## Update Bundle and Start Catarse 
+The current Catarse Rake is locked in at 1.8.7 - RVM uses 0.9.2.2  
+
+* Change /catarse/Gemfile:  
+`cd ~/catarse` (or your current branch folder)  
+`sudo nano Gemfile`  
+`gem rake, '0.9.2.2'`  
+
+* Update the Catarse Gem bundle:  
+`bundle update rake`  
+`bundle install`  
+
+* Migrate the database:  
+`bundle exec rake db:migrate`  
+_When "worker=0 ready" appears, you can leave the Terminal window open_   
+
+* Open a browser to:  
+`http://localhost:3000`  
+
+* Alternatively you can find your Ubuntu IP Address and ever that in a browser on your regular desktop outside of VM Ware:    
+`http://192.168.1.255:3000`  
+
+## Signup and Sign in to User and Admin Sections
+* Sign up and Sign in using Google or Facebook  
+Grant permissions when presented
+* Go back to VMWare, and in the running terminal, **STOP** your current unicorn session:    
+Type `ctrl-c`  
+Type `rails c`  
+* Choose your newly created user:  
+Type `u = User.first`
+* Make your new login the Admin User:  
+Type `u.update_attribute :admin, true`
+* Exit Rails:  
+Type `exit`
+* Restart catarse:  
+`bundle exec unicorn -p 3000`  
+_When "worker=0 ready" appears you can refresh your browser_  
+* Go to the Admin Dashboard:
+`http://localhost:3000/en/admin`  
+* Choose "Categories" from the top
+* Choose "New category" button from top right
+* Add new category information and save the new category  
+Browse around the admin Dashboard if you feel like it.  
+* When you're ready, go to:  
+`http://192.168.231.135:3000/en/projects/new`  
+* Create your new project   
+_Be sure to have a Vimeo video link available_  
+_Submit your finished project_  
+* You need to approve the new project:  
+`http://localhost:3000/projects/pending`  
+* Click "Visible", "Recommended", "Homepage" and "Can Finish"  
+* Click "Explore The Projects" at the top  
+
+The above should get you started using Catarse locally, and in as minimal time as possible. Thanks to Daniel, Jorge Guberte and Relsi Hur Maron for their work on the getting started documentation. Please test on Debian and other Ubuntu versions..If anything doesn't work..reply in the forum and I'll change it up..
