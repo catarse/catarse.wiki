@@ -18,8 +18,22 @@ Here's a complete breakdown of Installing Catarse on Ubuntu 11.10 using a VMWare
 `sudo apt-get install curl build-essential libssl-dev zlib1g zlib1g-dev imagemagick libmagickwand-dev rubygems postgresql openssl libreadline6 libreadline6-dev git-core libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`
 * Download and install RVM and Rails:  
 `curl -L get.rvm.io | bash -s stable --rails`  
+If the above URL doesn't work to download the latest RVM, try the alternative command below:  
+`curl -L https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer | bash -s stable --rails`  
+* Type:
 `source ~/.rvm/scripts/rvm`  
-* _NOTE: RVM will install version 1.93+ - You MUST type source ~/.rvm/scripts/rvm in EVERY terminal instance to use RVM_ 
+* _NOTE: RVM will install version 1.93+ - You MUST type source ~/.rvm/scripts/rvm in EVERY terminal instance to use RVM_  
+Alternatively, you can add or edit your ~/.bash_profile in order to use the simple command "rvm":  
+* Add or edit your ~/.bash_profile. Type:  
+`cd ~`  
+* Add or edit .bash_profile to your home folder. Type:  
+`touch .bash_profile`  
+`sudo nano .bash_profile`   
+* Insert the following code into ~/.bash_profile GoTo  
+[Add RVM to .bash_proflie](http://pastebin.com/c5BUuzFN)  
+* Exit Nano. Type:  
+`Ctrl-x`  
+`Yes`(x2)   
 * Install Ruby version to match Catarse script:  
 `rvm install ruby-1.9.2-p290`
 * Use ruby-1.9.2-p290 as default:  
