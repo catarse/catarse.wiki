@@ -50,15 +50,17 @@ To configure Sendgrip need to go to the console (rails -c), and issue the comman
 
 Configuration.create :name => 'sendgrid', :value => "sendgrid key"
 
+Then open the file "catarse/app/config/initializers/sendgrid.rb", and change the username.
+
 ## Analysis & Feedback
 [UserVoice](http://www.uservoice.com/) - Feedback & Online Help Desk analysis
 
-To configure UserVoice open the file "catarse\app\views\layouts\_uservoice.html.haml", and
+To configure UserVoice open the file "catarse/app/views/layouts/_uservoice.html.haml", and
 change the key, host and forum.
 
 [Google Analytics](http://www.google.com/analytics/) - Site visits analysis
 
-To configure Google Analytics open the file "catarse\app\views\layouts\_analytics.html.haml", and
+To configure Google Analytics open the file "catarse/app/views/layouts/_analytics.html.haml", and
 change _setAccount value.
 
 ## Other external integrations
