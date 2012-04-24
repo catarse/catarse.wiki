@@ -50,7 +50,7 @@ To configure Sendgrip need to go to the console (rails -c), and issue the comman
 
 Configuration.create :name => 'sendgrid', :value => "sendgrid key"
 
-Then open the file "catarse/app/config/initializers/sendgrid.rb", and change the username.
+Then open the file "catarse/app/config/initializers/sendgrid.rb", and change the user_name.
 
 ## Analysis & Feedback
 [UserVoice](http://www.uservoice.com/) - Feedback & Online Help Desk analysis
