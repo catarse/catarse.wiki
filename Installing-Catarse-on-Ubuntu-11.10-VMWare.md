@@ -140,9 +140,31 @@ Browse around the admin Dashboard if you feel like it.
 * Create your new project   
 _Be sure to have a Vimeo video link available_  
 _Submit your finished project_  
-* You need to approve the new project:  
-`http://localhost:3000/projects/pending`  
-* Click "Visible", "Recommended", "Homepage" and "Can Finish"  
-* Click "Explore The Projects" at the top  
 
-The above should get you started using Catarse locally, and in as minimal time as possible. Thanks to Daniel, Jorge Guberte and Relsi Hur Maron for their work on the getting started documentation. Please test on Debian and other Ubuntu versions..If anything doesn't work..reply in the forum and I'll change it up..
+## Approve The New Project (USE THIS FIX UNTIL THE PROJECT GETS UPDATED)    
+* In a NEW terminal window, type:  
+`cd catarse/app/admin`  
+* Edit the Administrator interface for your Projects. Type:   
+`sudo nano projects.rb` 
+* Enter the following additional code in the matching places:  
+* Near the Top of the code:  
+  
+> filter :visible  
+> filter :recommended  
+> filter :home_page  
+  
+* And down Below:  
+> f.input :visible  
+> f.input :recommended  
+> f.input :home_page  
+
+* Save and close. Type:  
+`Ctrl-X`  
+`Enter` Twice  
+* Go to your Catarse Administration section and edit your project (make sure you're logged in):  
+`http://localhost:3000/admin/projects`  
+* Choose **"EDIT"**  
+* Scroll to the bottom and check **"Visible", "Recommended" "Home page", and "Can Finish"**  
+* Click **"Update Project"**  
+* Refresh Your Catarse Homepage  
+`http://localhost:3000/`
