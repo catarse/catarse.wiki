@@ -102,8 +102,11 @@ The current Catarse Rake is locked in at 1.8.7 - RVM uses 0.9.2.2
 `bundle install`  
 
 * Migrate the database:  
-`bundle exec rake db:migrate`  
-_When "worker=0 ready" appears, you can leave the Terminal window open_   
+`bundle exec rake db:migrate`   
+
+* Start the Catarse application  
+`bundle exec unicorn -p 3000`  
+_When "worker=0 ready" appears, you can leave the Terminal window open_
 
 * Open a browser to:  
 `http://localhost:3000`  
