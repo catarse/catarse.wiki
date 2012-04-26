@@ -167,4 +167,6 @@ _Submit your finished project_
 * Scroll to the bottom and check **"Visible", "Recommended" "Home page", and "Can Finish"**  
 * Click **"Update Project"**  
 * Refresh Your Catarse Homepage  
-`http://localhost:3000/`
+`http://localhost:3000/`  
+
+The above should get you started using Catarse locally, and in as minimal time as possible. Thanks to Daniel, Jorge Guberte and Relsi Hur Maron for their work on the getting started documentation. Please test on Debian and other Ubuntu versions..If anything doesn't work..reply in the forum and I'll change it up..
