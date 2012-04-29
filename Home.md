@@ -1,7 +1,8 @@
 Welcome to the Catarse wiki! Here you'll find the resources needed to start developing your crowdfunding platform.
 
 [[Getting started]]
-[[Getting Started english version]]
+
+[[Getting Started   english version]]
 
 [[Configurations table]]
 
@@ -12,8 +13,6 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 [[Installing Catarse on Ubuntu 11.10 VMWare]]
 
 [[Heroku Needed Plugins]]
-
-[[Test, test, test]]
 
 [[Translating to English]]
 
