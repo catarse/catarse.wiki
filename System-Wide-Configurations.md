@@ -44,7 +44,7 @@ To configure Mailee we need to go to the console (rails -c), and issue the comma
 
 Configuration.create :name => 'mailee', :value => "mailee api url"
 
-[Sendgrip](http://sendgrid.com/) - Transactional emails
+[SendGrid](http://sendgrid.com/) - Transactional emails
 
 To configure Sendgrip need to go to the console (rails -c), and issue the command:
 
