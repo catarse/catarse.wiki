@@ -46,7 +46,7 @@ Configuration.create :name => 'mailee', :value => "mailee api url"
 
 [SendGrid](http://sendgrid.com/) - Transactional emails
 
-To configure Sendgrip need to go to the console (rails -c), and issue the command:
+To configure SendGrid need to go to the console (rails -c), and issue the command:
 
 Configuration.create :name => 'sendgrid', :value => "sendgrid key"
 
