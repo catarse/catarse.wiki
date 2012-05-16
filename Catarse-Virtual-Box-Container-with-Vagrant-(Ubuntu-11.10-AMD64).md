@@ -115,18 +115,18 @@ Type `exit`
 `bundle exec unicorn -p 3000`  
 _When "worker=0 ready" appears you can refresh your browser_  
 * Go to the Admin Dashboard:
-`http://localhost:3000/en/admin`  
+`http://Your-VM-ipAddress:3000/en/admin`  
 * Choose "Categories" from the top
 * Choose "New category" button from top right
 * Add new category information and save the new category  
 Browse around the admin Dashboard if you feel like it.  
 * When you're ready, go to:  
-`http://192.168.231.135:3000/en/projects/new`  
+`http://Your-VM-ipAddress:3000/projects/new`  
 * Create your new project   
 _Be sure to have a Vimeo video link available_  
 _Submit your finished project_  
 * You need to approve the new project:  
-`http://localhost:3000/projects/pending`  
+`http://Your-VM-ipAddress:3000/projects/pending`  
 * Click "Visible", "Recommended", "Homepage" and "Can Finish"  
 * Click "Explore The Projects" at the top 
 
