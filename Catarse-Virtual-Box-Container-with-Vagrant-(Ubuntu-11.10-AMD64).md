@@ -102,7 +102,7 @@ Next steps:
 ## Signup and Sign in to User and Admin Sections  
 * Sign up and Sign in using Google or Facebook    
 Grant permissions when presented  
-* Go back to VMWare, and in the running terminal, **STOP** your current unicorn session:    
+* Go back to your running Vagrant Catarse terminal, and **STOP** your current unicorn session:    
 Type `ctrl-c`  
 Type `rails c`  
 * Choose your newly created user:  
