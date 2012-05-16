@@ -97,7 +97,9 @@ _Sudo is auto configured for this account for use without password._
   
 * Erase a VM:  
 `vagrant destroy`  
-  
+ 
+### The container creates a barebones Catarse install from the Master branch Once installed, be sure to do a Git revision merge to update to the latest. Using Vagrant you can also create a 2nd container and Pull the development branch into that.  
+
 Next steps:  
 ## Signup and Sign in to User and Admin Sections  
 * Sign up and Sign in using Google or Facebook    
