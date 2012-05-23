@@ -24,13 +24,11 @@ If the above URL doesn't work to download the latest RVM, try the alternative co
 `source ~/.rvm/scripts/rvm`  
 * _NOTE: RVM will install version 1.93+ - You MUST type source ~/.rvm/scripts/rvm in EVERY terminal instance to use RVM_  
 Alternatively, you can add or edit your ~/.bash_profile in order to use the simple command "rvm":  
-* Add or edit your ~/.bash_profile. Type:  
-`cd ~`  
-* Add or edit .bash_profile to your home folder. Type:  
-`touch .bash_profile`  
-`sudo nano .bash_profile`   
-* Insert the following code into ~/.bash_profile GoTo  
-[Add RVM to .bash_proflie](http://pastebin.com/c5BUuzFN)  
+* Add or edit your ~/.bashrc. Type:  
+`cd ~`   
+`sudo nano .bashrc`   
+* Insert the following code into ~/.bashrc GoTo  
+[Add RVM to .bashrc](http://pastebin.com/c5BUuzFN)  
 * Exit Nano. Type:  
 `Ctrl-x`  
 `Yes`(x2)   
@@ -41,8 +39,8 @@ Alternatively, you can add or edit your ~/.bash_profile in order to use the simp
 
 ## Install and Configure Catarse
 * Download Catarse:  
-`git clone https://github.com/danielweinmann/catarse.git` (for master)
-`git clone https://github.com/danielweinmann/catarse.git develop` (for alternate branch - here 'develop' branch)
+`git checkout https://github.com/danielweinmann/catarse.git` (for master)
+`git checkout https://github.com/danielweinmann/catarse.git develop` (for alternate branch - here 'develop' branch)
 * Enter into Catarse directory:  
 `cd catarse` (or alternate branch)
 * A notice will come up: **Do you wish to trust this .rvmrc file? (~/catarse/.rvmrc)**  
