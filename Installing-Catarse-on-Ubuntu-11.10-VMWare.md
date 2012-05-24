@@ -39,8 +39,8 @@ Alternatively, you can add or edit your ~/.bash_profile in order to use the simp
 
 ## Install and Configure Catarse
 * Download Catarse:  
-`git checkout https://github.com/danielweinmann/catarse.git` (for master)
-`git checkout https://github.com/danielweinmann/catarse.git develop` (for alternate branch - here 'develop' branch)
+`git clone https://github.com/danielweinmann/catarse.git` (for master)  
+
 * Enter into Catarse directory:  
 `cd catarse` (or alternate branch)
 * A notice will come up: **Do you wish to trust this .rvmrc file? (~/catarse/.rvmrc)**  
@@ -63,7 +63,20 @@ Alternatively, you can add or edit your ~/.bash_profile in order to use the simp
     password: 'database_user_password'  
     host: localhost  
     port: 5432  
-* _NOTE: Remember the database name, current-catarse-username and password that you entered!!_
+* _NOTE: Remember the database name, current-catarse-username and password that you entered!!_  
+
+### Catarse Development Branch  
+If you are wanting to work on the Development branch of Catarse, try this. From the catarse directory:  
+`git checkout -b origin/develop`  
+  
+* NOTE: Although many tests are passing on it, the Development branch is still fairly unstable in some areas and represents the bleeding edge of Catarse.. There are some dependency changes. You'll need to use Ruby-1.9.2-p320:  
+`rvm install ruby-1.9.2-p320`  
+`rvm use ruby-1.9.2-p320 --default`  
+    
+* Also during bundle install, you'll run into a Curl error with installing the Curb 0.8.0 gem. To fix this run:
+`sudo apt-get install libcurl4-gnutls-dev`  
+`gem install curb`  
+`bundle install`
 
 ## Install and Setup PostgreSQL Database:  
 * Create PostgreSQL Database User:  
