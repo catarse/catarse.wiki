@@ -53,7 +53,9 @@ Shut Down the VM
 `Edit Vagrantfile`  
 
 * Uncomment the following:  
+`config.vm.boot_mode = gui`  
 `config.vm.network :bridged`  
+NOTE: uncommenting the Boot Mode option opens a command line at startup. The username is vagrant and password is vagrant. Once you get up and running you can comment this option and use Putty or Terminal to access your VM.  
 
 * Exit `Ctrl+X, enter enter`  
   
