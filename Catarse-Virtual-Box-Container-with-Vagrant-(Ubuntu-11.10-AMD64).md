@@ -1,21 +1,38 @@
-Catarse development ready Virtual Box container.  
+# Catarse development ready Virtual Box container.  
 To make things very easy for new developers exploring the Catarse Crowdfunding platform, I've created a ready made Ubuntu 11.10 VM to be used in conjunction with Vagrant and Virtual Box. Both free, open source and easy to configure.  
   
 The VM has been configured with all the Catarse dependencies, RVM, Ruby and Gems to load a basic localhost testing version. Using this method, you will be up and running in under 20 minutes (including download time, depending on your internet speed). Lets get started.  
 
-Here's what you'll need:  
-Vagrant (download and install a version for your computer's OS. The following will assume Mac OSX) Vagrant is a VM tool to allow developers to create, destroy and alter ready made instances of Virtual Box containers.  
+## FOR MAC AND LINUX USERS  
+* Vagrant (download and install a version for your computer's OS. The following will assume Mac OSX) Vagrant is a VM tool to allow developers to create, destroy and alter ready made instances of Virtual Box containers.  
 [http://downloads.vagrantup.com/tags/v1.0.3](http://downloads.vagrantup.com/tags/v1.0.3)  
 
-Virtual Box (download and install a version for your computer's OS. The following will assume Mac OSX)  
+* Virtual Box (download and install a version for your computer's OS. The following will assume Mac OSX)  
 [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)  
+
+## FOR WINDOWS USERS  
+Really Easy! You will use Chocolately, the Windows package manager to install. You will need Windows .Net Framework 4 to get started: [http://www.microsoft.com/en-us/download/details.aspx?id=17851](http://www.microsoft.com/en-us/download/details.aspx?id=17851)  
   
-After programs are downloaded and installe don your system, OPEN a Terminal instance:    
+* After downloaded and installed, open a command Prompt and type:  
+`cd c:\`  
+  
+* Download and install Chocolately. From the C:\ prompt:  
+`@powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('http://bit.ly/psChocInstall'))"`  
+  
+* Close and reopen your Command Shell, then install Vagrant w/ dependencies. From C:\ prompt:  
+`cinst Vagrant.install`  
+  
+Wait until, VirtualBox, Vagrant, and Putty are installed.
+
+# Create and Initialize Your New Catarse VM
+After programs are downloaded and installed on your system, OPEN a new Terminal or Windows Command Prompt instance:    
 * Create a Vagrant Host Folder:  
 `sudo mkdir catarse_vagrant`  
+**(Windows)**  
+`mkdir catarse_vagrant`   
 `cd catarse_vagrant` 
   
-* Install the Vagrant Guest Additions:  
+* Install the Vagrant Guest Additions (**DO NOT RUN THIS FOR WINDOWS**):  
 `vagrant gem install vagrant-vbguest`  
 
 * Download and initialize the Catarse Ubuntu VM:  
@@ -32,10 +49,14 @@ Shut Down the VM
 
 * Open the Vagrant config file:  
 `sudo nano Vagrantfile`  
-Uncomment the following:  
+**(WINDOWS)**  
+`Edit Vagrantfile`  
+
+* Uncomment the following:  
 `config.vm.network :bridged`  
 
 * Exit `Ctrl+X, enter enter`  
+  
 
 * Restart the VM:  
 `vagrant up`  
@@ -71,6 +92,7 @@ eg; http://192.168.1.19:3000
   
 And your local version of Catarse will fire up!  
 
+# Test and Develop
 * From here you can continue to test and develop your application. Here are some details that are preset in the Catarse Ubuntu Server VM:  
 
 * Catarse database.yml:  
