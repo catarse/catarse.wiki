@@ -22,7 +22,7 @@ Really Easy! You will use Chocolately, the Windows package manager to install. Y
 * Close and reopen your Command Shell, then install Vagrant w/ dependencies. From C:\ prompt:  
 `cinst Vagrant.install`  
   
-Wait until, VirtualBox, Vagrant, and Putty are installed.
+Wait until, VirtualBox, Vagrant, and Putty are installed. Feel Free to browse [http://chocolatey.org](http://chocolatey.org) for more info.  
 
 # Create and Initialize Your New Catarse VM
 After programs are downloaded and installed on your system, OPEN a new Terminal or Windows Command Prompt instance:    
