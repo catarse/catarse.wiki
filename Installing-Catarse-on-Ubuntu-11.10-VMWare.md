@@ -1,7 +1,7 @@
 Here's a complete breakdown of Installing Catarse on Ubuntu 11.10 using a VMWare Fusion on Mac OSX Lion. This installation has been tested a few times with several blank VMWare Ubuntu VM's while creating this post. This may or may not work on other versions of Ubuntu or Debian. Your mileage will vary.
 
 ## Download and Install Ubuntu
-* Download a Ubuntu i386 .iso from [http://www.ubuntu.com/download/ubuntu/download](http://www.ubuntu.com/download/ubuntu/download)
+* Download a Ubuntu 11.10 i386 or amd64 server .iso from [http://mirrors.melbourne.co.uk/ubuntu-releases/oneiric/](http://mirrors.melbourne.co.uk/ubuntu-releases/oneiric/)
 * Install and fire up your Ubuntu 11.10 VM in VMWare - I've used the basic settings: 1GB RAM and 20GB Hardrive. I'd share the desktop and home folder too.
 * Login and open Terminal
 * Edit "Profile Preferences"
