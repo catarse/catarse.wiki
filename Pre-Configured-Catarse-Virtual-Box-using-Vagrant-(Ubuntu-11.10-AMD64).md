@@ -1,7 +1,11 @@
 # Catarse development ready Virtual Box container.  
 To make things very easy for new developers exploring the Catarse Crowdfunding platform, I've created a ready made Ubuntu 11.10 VM to be used in conjunction with Vagrant and Virtual Box. Both free, open source and easy to configure.  
   
-The VM has been configured with all the Catarse dependencies, RVM, Ruby and Gems to load a basic localhost testing version. Using this method, you will be up and running in under 20 minutes (including download time, depending on your internet speed). Lets get started.  
+The VM has been configured with all the Catarse dependencies, RVM, Ruby and Gems to load a basic localhost testing version. Using this method, you will be up and running in under 20 minutes (including download time, depending on your internet speed).  
+
+**_NOTE: There are two SEPARATE vagrant/catarse configured VM's that can be installed. One for the Master Branch and one for the develop branch. If you want to test bot, it is suggested to install them each separately in their own directory and in a different process._**
+
+Lets get started.  
 
 ## FOR MAC AND LINUX USERS  
 * Vagrant (download and install a version for your computer's OS. The following will assume Mac OSX) Vagrant is a VM tool to allow developers to create, destroy and alter ready made instances of Virtual Box containers.  
@@ -35,34 +39,25 @@ After programs are downloaded and installed on your system, OPEN a new Terminal 
 * Install the Vagrant Guest Additions (**DO NOT RUN THIS FOR WINDOWS**):  
 `vagrant gem install vagrant-vbguest`  
 
+## Install Catarse MASTER branch
 * Download and initialize the Catarse Ubuntu VM:  
-`vagrant box add catarse-ubuntu.11.10.server.amd64 http://www.knostic.org/downloads/vm/catarse-ubuntu.11.10.server.amd64.box`  
+`vagrant box add Ubuntu_11.10_amd64-Catarse-Master http://www.knostic.org/downloads/vm/Ubuntu_11.10_amd64-Catarse-Master.box`  
 (Grab a cup of Coffee while your VM downloads)  
   
 * When it's finished downloading, initialize your VM and load it into Virtual Box:  
-`vagrant init catarse-ubuntu.11.10.server.amd64`  
+`vagrant init Ubuntu_11.10_amd64-Catarse-Master`  
 `vagrant up`  
 
-* Your new VM will have NAT turned on with an IP address of 10.0.2.15. In order to be able to run Catarse and test it in a browser we need to Bridge the network between your host computer and the VM. Do this:  
-Shut Down the VM 
-`vagrant halt`  
-
-* Open the Vagrant config file:  
-`sudo nano Vagrantfile`  
-**(WINDOWS)**  
-`Edit Vagrantfile`  
-
-* Uncomment the following:  
-`config.vm.boot_mode = gui`  
-`config.vm.network :bridged`  
-NOTE: uncommenting the Boot Mode option opens a command line at startup. The username is vagrant and password is vagrant. Once you get up and running you can comment this option and use Putty or Terminal to access your VM.  
-
-* Exit `Ctrl+X, enter enter`  
+## Install Catarse DEVELOP branch
+* Download and initialize the Catarse Ubuntu VM:  
+`vagrant box add Ubuntu_11.10_amd64-Catarse-Develop http://www.knostic.org/downloads/vm/Ubuntu_11.10_amd64-Catarse-Develop.box`  
+(Grab a cup of Coffee while your VM downloads)  
   
+* When it's finished downloading, initialize your VM and load it into Virtual Box:  
+`vagrant init Ubuntu_11.10_amd64-Catarse-Develop`  
+`vagrant up` 
 
-* Restart the VM:  
-`vagrant up`  
-
+### Continue Installation
 * Virtual Box will start and configure your new container. During configuration, you'll be asked to choose a "Bridged Network Device" for the container to connect to.  
 If your host computer is on a wireless connection, choose 1. Wireless  
 If your host computer is on a wired ethernet connection, choose 2. Ethernet  
