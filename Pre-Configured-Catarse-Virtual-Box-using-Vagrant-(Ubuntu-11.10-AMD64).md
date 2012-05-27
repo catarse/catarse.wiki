@@ -5,6 +5,8 @@ The VM has been configured with all the Catarse dependencies, RVM, Ruby and Gems
 
 **_NOTE: There are two SEPARATE vagrant/catarse configured VM's that can be installed. One for the Master Branch and one for the develop branch. If you want to test bot, it is suggested to install them each separately in their own directory and in a different process._**
 
+_**NOTE #2: You need to know some linux commands and be familiar with Rails. Google is your friend!**_
+
 Lets get started.  
 
 ## FOR MAC AND LINUX USERS  
