@@ -1,5 +1,7 @@
 Here's a complete breakdown of Installing Catarse on Ubuntu 11.10 using a VMWare Fusion on Mac OSX Lion. This installation has been tested a few times with several blank VMWare Ubuntu VM's while creating this post. This may or may not work on other versions of Ubuntu or Debian. Your mileage will vary.
 
+_**NOTE: You need to know some linux commands and be familiar with Rails. Google is your friend!**_
+
 ## Download and Install Ubuntu
 * Download a Ubuntu 11.10 i386 or amd64 server .iso from [http://mirrors.melbourne.co.uk/ubuntu-releases/oneiric/](http://mirrors.melbourne.co.uk/ubuntu-releases/oneiric/)
 * Install and fire up your Ubuntu 11.10 VM in VMWare - I've used the basic settings: 1GB RAM and 20GB Hardrive. I'd share the desktop and home folder too.
@@ -101,15 +103,11 @@ If you are logged into the PostgreSQL prompt, you are connected!
 type:`\q`  
 
 ## Update Bundle and Start Catarse 
-The current Catarse Rake is locked in at 1.8.7 - RVM uses 0.9.2.2  
 
 * Change /catarse/Gemfile:  
 `cd ~/catarse` (or your current branch folder)  
-`sudo nano Gemfile`  
-`gem rake, '0.9.2.2'`  
 
-* Update the Catarse Gem bundle:  
-`bundle update rake`  
+* Update the Catarse Gem bundle: 
 `bundle install`  
 
 * Migrate the database:  
@@ -180,4 +178,5 @@ _Submit your finished project_
 * Refresh Your Catarse Homepage  
 `http://localhost:3000/`  
 
-The above should get you started using Catarse locally, and in as minimal time as possible. Thanks to Daniel, Jorge Guberte and Relsi Hur Maron for their work on the getting started documentation. Please test on Debian and other Ubuntu versions..If anything doesn't work..reply in the forum and I'll change it up..
+The above should get you started using Catarse locally, and in as minimal time as possible. This tutorial has not been tested in other flavors of *nix..CentOS, fedora, redHat and even Debian will all need their own modifications so be prepared!  
+Thanks to Daniel, Jorge Guberte and Relsi Hur Maron and everyone else for their incredible contributions to the Catarse project and for their work on the getting started documentation. If anything doesn't work..reply in the forum and I'll change it up..
