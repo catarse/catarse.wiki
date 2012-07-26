@@ -15,3 +15,5 @@
 * Neighbor.ly: http://www.neighbor.ly/
 
 * MedStartr: http://www.medstartr.com/
+
+* Lincipit: http://www.lincipit.com/
