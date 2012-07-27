@@ -8,6 +8,12 @@
 
 * Impulso: http://www.impulso.org.br
 
+* Nos.vc: http://www.nos.vc
+
+* Fomente Cultura: http://www.fomentecultura.com.br
+
+
+
 ### Worldwide
 
 * We The Threes: http://www.wethetrees.com/
@@ -17,3 +23,9 @@
 * MedStartr: http://www.medstartr.com/
 
 * Lincipit: http://www.lincipit.com/
+
+* Fund Weaver: http://www.fundweaver.com/
+
+* Crowdfunded: http://crowdfunded.dk/
+
+* Peoplefund.it: http://www.peoplefund.it/
