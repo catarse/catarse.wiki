@@ -6,7 +6,7 @@ Facebook, Gmail, Orkut, Twitter, Yahoo, LinkedIn, GitHub
 
 To configure the login application we need to go to the console (rails -c), and issue the command (Twitter example):
 
-OauthProviders.Create :name => 'Twitter', :key => 'myconsumerkey', :secret => 'myconsumersecret', :strategy => 'Twitter', :path => 'twitter' 
+OauthProvider.create :name => 'Twitter', :key => 'myconsumerkey', :secret => 'myconsumersecret', :strategy => 'Twitter', :path => 'twitter' 
 
 ## Payment Gateways
 [PayPal](https://www.paypal.com/) 
