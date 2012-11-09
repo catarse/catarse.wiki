@@ -23,7 +23,8 @@ Really Easy! You will use Chocolately, the Windows package manager to install. Y
 `cd c:\`  
   
 * Download and install Chocolately. From the C:\ prompt:  
-`C:\> @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString('http://bit.ly/psChocInstall'))" && SET PATH=%PATH%;%systemdrive%\chocolatey\bin`  
+`C:\> @powershell -NoProfile -ExecutionPolicy unrestricted -Command "iex ((new-object net.webclient).DownloadString`
+`('http://bit.ly/psChocInstall'))"&& SET PATH=%PATH%;%systemdrive%\chocolatey\bin`
   
 * Close and reopen your Command Shell, then install Vagrant w/ dependencies. From C:\ prompt:  
 `cinst Vagrant.install`  
