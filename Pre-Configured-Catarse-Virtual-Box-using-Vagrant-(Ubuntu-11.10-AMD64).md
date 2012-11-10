@@ -77,10 +77,12 @@ If your host computer is on a wired ethernet connection, choose 2. Ethernet
 
 * At the start of your SSH session, some server information will appear. Make a note of your IP address for eth1  
   
-* Your VM  command prompt will look like:  
+* Your VM  **command prompt** will look like:  
 `$vagrant@ubuntu-oneiric:`  
   
-* Change into the Catarse application and run Catarse. At the VM command prompt  
+* Change into the Catarse application and run Catarse. At the VM command prompt type:  
+`cd catarse`  
+then  
 `bundle exec unicorn -p 3000`  
   
 The Unicorn server if fully initialized when you see:  
