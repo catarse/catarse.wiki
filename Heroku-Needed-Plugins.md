@@ -9,6 +9,8 @@ This are the plugins needed to set and configure on Heroku to run Catarse.
 [ZerigoDNS](https://devcenter.heroku.com/articles/zerigo_dns) - For domain name handling.
 or [Custom Domains configuration](https://devcenter.heroku.com/articles/custom-domains) (not really a plugin) 
 
+[Memcached](https://addons.heroku.com/memcache) - Memcache daemon, necessary to run Catarse on Heroku.
+
 
 
 
