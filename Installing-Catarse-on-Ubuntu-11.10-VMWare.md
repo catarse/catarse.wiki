@@ -24,6 +24,7 @@ _**NOTE: You need to know some linux commands and be familiar with Rails. Google
 `curl -L get.rvm.io | bash -s stable --rails`  
 If the above URL doesn't work to download the latest RVM, try the alternative command below:  
 `curl -L https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer | bash -s stable --rails`  
+WARNING : this will fill your `.rvm` directory with more than 300MB of stuff. 
 * Type:
 `source ~/.rvm/scripts/rvm`  
 * _NOTE: RVM will install version 1.93+ - You MUST type source ~/.rvm/scripts/rvm in EVERY terminal instance to use RVM_  
