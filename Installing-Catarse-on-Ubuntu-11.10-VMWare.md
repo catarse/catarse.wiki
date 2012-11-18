@@ -17,7 +17,9 @@ _**NOTE: You need to know some linux commands and be familiar with Rails. Google
 * Upgrade Ubuntu   
 `sudo apt-get upgrade`
 * Install Ruby and RVM essential dependencies:  
-`sudo apt-get install curl build-essential libssl-dev zlib1g zlib1g-dev imagemagick libmagickwand-dev rubygems postgresql openssl libreadline6 libreadline6-dev git-core libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`
+`sudo apt-get install curl build-essential libssl-dev zlib1g zlib1g-dev imagemagick libmagickwand-dev rubygems postgresql`
+`sudo apt-get install openssl libreadline6 libreadline6-dev git-core libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev`
+`sudo apt-get install autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`
 * Download and install RVM and Rails:  
 `curl -L get.rvm.io | bash -s stable --rails`  
 If the above URL doesn't work to download the latest RVM, try the alternative command below:  
