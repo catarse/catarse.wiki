@@ -39,6 +39,7 @@ Alternatively, you can add or edit your ~/.bash_profile in order to use the simp
 `Yes`(x2)   
 * Install Ruby version to match Catarse script:  
 `rvm install ruby-1.9.2-p290`
+If it complains that you need to install ruby-rvm package, then you need to reconfigure the terminal to Run command as login shell (see above) or you need to run: `/bin/bash --login`
 * Use ruby-1.9.2-p290 as default:  
 `rvm use ruby-1.9.2-p290 --default`
 
