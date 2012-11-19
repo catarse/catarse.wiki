@@ -19,7 +19,10 @@ _**NOTE: You need to know some linux commands and be familiar with Rails. Google
 * Install Ruby and RVM essential dependencies:  
 `sudo apt-get install curl build-essential libssl-dev zlib1g zlib1g-dev imagemagick libmagickwand-dev rubygems postgresql`
 `sudo apt-get install openssl libreadline6 libreadline6-dev git-core libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev`
-`sudo apt-get install autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`
+`sudo apt-get install autoconf libc6-dev libncurses-dev automake libtool bison subversion libpq-dev postgresql-server-dev-all`    
+Moreover, you need a JavaScript Runtime, e.g. node.js but there are more options, see : <https://github.com/sstephenson/execjs>    
+And you need the unaccent extension for postgresql.    
+`sudo apt-get install postgresql-contrib nodejs`    
 * Download and install RVM and Rails:  
 `curl -L get.rvm.io | bash -s stable --rails`  
 If the above URL doesn't work to download the latest RVM, try the alternative command below:  
@@ -117,9 +120,11 @@ type:`\q`
 * Migrate the database:  
 `bundle exec rake db:migrate`   
 
-* Start the Catarse application  
-`bundle exec unicorn -p 3000`  
+* \(outdated\) : Start the Catarse application 
+ \(outdated\) `bundle exec unicorn -p 3000`  
 _When "worker=0 ready" appears, you can leave the Terminal window open_
+* "we removed the unicorn from the bundle in the last version. We are considering going back to it.
+For now just type    `rails s`   to start the Catarse application "
 
 * Open a browser to:  
 `http://localhost:3000`  
