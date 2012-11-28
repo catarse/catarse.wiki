@@ -120,6 +120,9 @@ type:`\q`
 * Migrate the database:  
 `bundle exec rake db:migrate`   
 
+* Seed your database, Catarse uses the `db/seeds.rb` file to bootstrap the categories and notification types. To create your own categories go ahead and change this file. After that you can run:  
+`bundle exec rake db:seed`
+
 * \(outdated\) : Start the Catarse application 
  \(outdated\) `bundle exec unicorn -p 3000`  
 _When "worker=0 ready" appears, you can leave the Terminal window open_
