@@ -28,4 +28,4 @@
 
 * Crowdfunded: http://crowdfunded.dk/
 
-* Peoplefund.it: http://www.peoplefund.it/
+* Peoplefund.it: http://www.peoplefund.it/ - I'm pretty sure PeopleFund.It does NOT use catarse. They developed their own platform. A snapshot of their code base is here https://github.com/keofilms/Peoplefund.it (but sadly not been maintained since) - JosefDavies-Coates
