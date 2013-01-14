@@ -16,7 +16,7 @@
 
 ### Worldwide
 
-* We The Trees: http://www.wethetrees.com/ - it certainly said powered by catarse before, but now says powered by crowdfundhq.com - although it still looks exactly the same, so my bet is the same people behind wethetrees have started to sell hosted versions of catarse via crowdfundhq.com which means that should probably be on this list too :) - jdaviescoates
+* We The Trees: http://www.wethetrees.com/ - did initially use catarse, but now powered by non-opensource crowdfundhq.com, written with sinatra - jdaviescoates
 
 * Neighbor.ly: http://www.neighbor.ly/
 
