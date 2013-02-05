@@ -80,7 +80,7 @@ Choose `cancel` for right now
 `cd ..`    
 
 * Install the PostgreSQL Database and gem:  
-`sudo apt-get install postgresql pgadmin3 libpq-dev postgresql-server-dev-all postgresql-contrib`        
+`sudo apt-get install postgresql pgadmin3 libpq-dev postgresql-server-dev-all postgresql-contrib xsel`        
 `gem install pg`  
 
 * We'll need to add the default postgres user password or else we can't access psql   
@@ -218,30 +218,89 @@ The above should get you started using Catarse locally, and in as minimal time a
 `git add .`  
 `git commit -m "Bundle Package"`
 
-### Get set with Heroku  
-* Create the Heroku app. if you haven't already, sign up for a free account at [http://heroku.com](http://heroku.com)  
+## Get set with Heroku  
+
+### Create  SSH keys
+* In order to push to Heroku, you have to setup some ssh keys
+`cd ~/.ssh`    
+  
+* Backup your current keys if you have any - List files in ~/.ssh folder  
+`ls -la`  
+
+* Check for the **is_rsa** file - If you have, continue below. If you don't, skip to `**Create New SSH Key**`  
+
+* Make a backup folder 
+`mk_dir key_backup` 
+
+* Copy your current key to the backup folder  
+```cp is_rsa* key_backup```  
+
+* Delete your old key  
+```rm id_rsa*```  
+
+* Create a new SSH Key  
+`ssh-keygen -t rsa -C "MY_EMAIL@ADDRESS"`  
+`Enter for file location`  
+`Create passphrase`  
+`Enter new passphrase`   
+
+* Create the pbcopy function on your Linux machine. 
+
+* Create a new ~./bash_aliases file  
+`sudo nano ~/.bash_aliases`  
+
+* Enter the following into the ~/.bash_aliases file  
+`alias pbcopy='xsel --clipboard --input'`   
+`alias pbpaste='xsel --clipboard --output'`  
+`Ctrl-x` and Enter to save and exit
+
+* Activate the ~/.bash_aliases file in the current bash session  
+`source ~/.bash_aliases`  
+  
+* Copy new Key to clipboard  
+`pbcopy < ~/.ssh/id_rsa.pub`  
+
+* If you haven't already, sign up for a free account at [http://heroku.com](http://heroku.com)
+
+* To Enter new public_key in Heroku, Login to your Heroku acct and go to Account Profile at Top Right  
+
+* Scroll to the SSH Keys Section  
+
+* Click to put the cursor in `Add Shh Key..` field  
+
+* Paste the SSH key from the clipboard into the field  
+
+* Click `Add key` button  
+
+### Create the Heroku app. 
 
 * Download and install the Heroku Toolbelt from toolbelt.heroku.com  
+Type `cd`  
 `wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh`  
 
-* Login to Heroku from the command line:
+* Change back into your catarse folder  
+`cd ~/railsApps/catarse`  
+
+* Login to your local Heroku toolbelt from the command line:
 `heroku login`  
 
-* create your catarse app
-`heroku create`
+* create your catarse app  
+`heroku create`  
 
 * Make a note of your new apps web address!  
 
 * Create the free postgresql database on heroku  
 `heroku addons:add heroku-postgresql:dev`  
 
-* Push to heroku  
+* Push to Heroku  
 `git push heroku master`  
+
+* In the popup, enter your SSH passphrase you created earlier.  
 
 * Migrate your database  
 `heroku run rake db:migrate`  
 
-* Seed your database with the categories and configurations in seeds.rb
+* Seed your database with the categories and configurations in seeds.rb  
 `heroku run rake db:seed`  
   
 * Open a browser to your heroku app http address  
