@@ -10,9 +10,7 @@ Welcome to the Catarse wiki! Here you'll find the resources needed to start deve
 
 [[Project's Life Cycle]]
 
-[[Pre Configured Catarse Virtual Box using Vagrant (Ubuntu 11.10 AMD64)]]
-
-[[Installing Catarse on Ubuntu 11.10 VMWare]]
+[[Installing Catarse on Ubuntu 12.04 VMWare]]
 
 [[Heroku Needed Plugins]]
 
