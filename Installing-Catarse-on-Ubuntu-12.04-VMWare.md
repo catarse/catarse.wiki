@@ -210,14 +210,15 @@ The above should get you started using Catarse locally, and in as minimal time a
 `git add public/assets`  
 `git commit -m "vendor compiled assets"`  
 
-* Package your gems
-`bundle package`  
-`bundle install`
+* Package your gems  
+`bundle package --all`  
+`bundle install`  
 
 * Add the files to Git  
 `git add .`  
 `git commit -m "Bundle Package"`
 
+### Get set with Heroku  
 * Create the Heroku app. if you haven't already, sign up for a free account at [http://heroku.com](http://heroku.com)  
 
 * Download and install the Heroku Toolbelt from toolbelt.heroku.com  
