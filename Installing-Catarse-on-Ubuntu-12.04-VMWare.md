@@ -56,6 +56,9 @@ Choose `cancel` for right now
 * Create Catarse Gemset:  
 `rvm gemset create catarse`  
 
+* Use the new 1.9.3 gemset  
+`rvm use 1.9.3@catarse`  
+
 ### The Postgresql Database  
 * You're going to clone the database settings file  
 `cd config`  
