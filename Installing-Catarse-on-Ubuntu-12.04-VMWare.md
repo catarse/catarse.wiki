@@ -112,7 +112,9 @@ Choose `cancel` for right now
 `gem install rmagick`  
 
 * Make sure that the previous gems installed correctly then create your bundle your Gems!      
-`bundle install`   
+`bundle install`  
+
+* NOTE: If you run into dependency errors, you may have to add those gems to the Gemfile and re-run bundle install 
 
 * Create PostgreSQL Database User:  
 `sudo -u postgres createuser -D -P catarse`  
