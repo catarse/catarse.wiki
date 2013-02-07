@@ -98,7 +98,7 @@ Choose `cancel` for right now
 `gem install curb`  
 `gem install rmagick`
 
-* Make sure that the preious gems installed correctly then create your bundle your Gems!      
+* Make sure that the previous gems installed correctly then create your bundle your Gems!      
 `bundle install`   
 
 * Create PostgreSQL Database User:  
