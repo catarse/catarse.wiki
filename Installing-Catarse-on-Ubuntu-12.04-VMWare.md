@@ -159,7 +159,7 @@ type:`\q`
 * Add the following to the top of the spec/spec_helper.rb file:  
 `require 'shoulda`   
 
-* Update the Catarse Gem bundle: 
+* Update the Catarse Gem bundle:  
 `bundle update`  
 
 * Migrate the database:  
