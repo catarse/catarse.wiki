@@ -96,7 +96,9 @@ Choose `cancel` for right now
 * Time to bundle all of our gems in the Gemfile but first lets fix some errors that will come up with Curb and rmagick:  
 `sudo apt-get install libcurl4-gnutls-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev libmagickcore-dev`  
 `gem install curb`  
-`gem install rmagick`    
+`gem install rmagick`
+
+* Make sure that the preious gems installed correctly then create your bundle your Gems!      
 `bundle install`   
 
 * Create PostgreSQL Database User:  
