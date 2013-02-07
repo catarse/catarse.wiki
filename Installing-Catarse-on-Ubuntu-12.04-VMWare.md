@@ -94,7 +94,7 @@ Choose `cancel` for right now
 
 ### Bundle and create user/database  
 * Time to bundle all of our gems in the Gemfile but first lets fix some errors that will come up with Curb and rmagick:  
-`sudo apt-get install libcurl4-gnutls-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev libmagickcore-dev`  
+`sudo apt-get install libcurl4-gnutls-dev libmagickcore-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev`  
 `gem install curb`  
 `gem install rmagick`
 
