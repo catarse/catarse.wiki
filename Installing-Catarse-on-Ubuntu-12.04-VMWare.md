@@ -83,8 +83,11 @@ Choose `cancel` for right now
 `cd ..`    
 
 * Install the PostgreSQL Database and gem. We are using aptitude as the package updater. Use apt-get id you have problems:  
+
+* Update your ubuntu packages  
 `sudo aptitude update` 
 
+* Postgresql  
 `sudo aptitude install postgresql pgadmin3 libpq-dev postgresql-server-dev-all postgresql-contrib xsel`        
 `gem install pg`  
 
@@ -99,9 +102,12 @@ Choose `cancel` for right now
 
 ### Bundle and create user/database  
 * Time to bundle all of our gems in the Gemfile but first lets fix some errors that will come up with Curb and rmagick. We are using aptitude as the package updater. Use apt-get id you have problems:  
+
+* Curl and Curb gem  
 `sudo aptitude install libcurl4-gnutls-dev`   
 `gem install curb`  
 
+* Imagemagick and rmagick gem  
 `sudo aptitude install libmagickcore-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev`  
 `gem install rmagick`  
 
