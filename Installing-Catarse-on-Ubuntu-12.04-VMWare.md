@@ -82,8 +82,10 @@ Choose `cancel` for right now
 * Change back to the catarse root directory  
 `cd ..`    
 
-* Install the PostgreSQL Database and gem:  
-`sudo apt-get install postgresql pgadmin3 libpq-dev postgresql-server-dev-all postgresql-contrib xsel`        
+* Install the PostgreSQL Database and gem. We are using aptitude as the package updater. Use apt-get id you have problems:  
+`sudo aptitude update` 
+
+`sudo aptitude install postgresql pgadmin3 libpq-dev postgresql-server-dev-all postgresql-contrib xsel`        
 `gem install pg`  
 
 * We'll need to add the default postgres user password or else we can't access psql   
@@ -96,10 +98,12 @@ Choose `cancel` for right now
 `Ctrl-D` to exit psql    
 
 ### Bundle and create user/database  
-* Time to bundle all of our gems in the Gemfile but first lets fix some errors that will come up with Curb and rmagick:  
-`sudo apt-get install libcurl4-gnutls-dev libmagickcore-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev`  
+* Time to bundle all of our gems in the Gemfile but first lets fix some errors that will come up with Curb and rmagick. We are using aptitude as the package updater. Use apt-get id you have problems:  
+`sudo aptitude install libcurl4-gnutls-dev`   
 `gem install curb`  
-`gem install rmagick`
+
+`sudo aptitude install libmagickcore-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev`  
+`gem install rmagick`  
 
 * Make sure that the previous gems installed correctly then create your bundle your Gems!      
 `bundle install`   
