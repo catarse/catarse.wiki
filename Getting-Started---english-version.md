@@ -56,9 +56,9 @@ Wait for the process to finish. If it goes error-free, run the command:
 
 `~$ rake db:migrate`
 
-With that done, we can run the system. In the terminal, fire up the command: 
-`~$ bundle exec unicorn -p 3000`
-Wait for the message “worker=0 ready” and then reach the system on http://localhost:3000/
+With that done, we can run the system. In the terminal, fire up your server with the command: 
+`~$ rails s`
+Wait for the message “Listening on 0.0.0.0:3000, CTRL+C to stop” and then reach the system on http://localhost:3000/
 If everything went as planned,  you'll now facing this screen:
 
 
@@ -92,5 +92,4 @@ To mark the project as active, just check the Visível (Visible), Recomendado(Re
 With that done, the project will be available to the users:
 
 I think that's all for now. I'd like to thank Softa for releasing the system to the community, because i'm sure that having it as a starting point will be very helpful to those wishing to implement this kind of system. And i'd like to thank Daniel for the tips which made this post possible, and i wish i can contribute to the project somehow.
-
 
