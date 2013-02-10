@@ -56,6 +56,10 @@ Wait for the process to finish. If it goes error-free, run the command:
 
 `~$ rake db:migrate`
 
+And now, seed your catarse running the command :
+
+`~$ rake db:seed`
+
 With that done, we can run the system. In the terminal, fire up your server with the command: 
 `~$ rails s`
 Wait for the message “Listening on 0.0.0.0:3000, CTRL+C to stop” and then reach the system on http://localhost:3000/
