@@ -69,7 +69,8 @@ and http://zamboni.readthedocs.org/en/latest/topics/install-zamboni/vagrant-on-w
 ## 6 - Running the Machine
 
 - Inside the `catarse/` directory, type `vagrant gem install librarian`
-- After the successful installation, type `vagrant up`
+- Type `vagrant gem install vagrant-vbguest` to keep the VM shared connection updated
+- After the successful installation of these gems, type `vagrant up`
 - This command will download a virtual machine and install some essential packages.
 
 ## 7- Provisioning
