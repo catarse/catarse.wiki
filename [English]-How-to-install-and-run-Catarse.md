@@ -2,7 +2,7 @@
 
 Ok, there are a few (but small) steps to run catarse on your machine, even if it is a Windows-based one.
 
-
+**NOTE:** This will take some minutes to go depending on your configurations. The whole process can take more than 10 minutes if your connection is slow. But, for your happiness, this only happens on the first run. After that, everything will be amazingly fast.
 
 ## 1 - Download Vagrant
 
