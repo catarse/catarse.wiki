@@ -1,31 +1,32 @@
 ## Welcome to the Catarse wiki! 
-## Here you'll find the resources needed to start developing your crowdfunding platform.
+*Here you'll find the resources needed to start developing your crowdfunding platform.*
 
 
+### If you want to run with [Vagrant](http://vagrantup.com) (and we recommend):
+- *Vagrant is open-source software for creating and configuring virtual development environments. It can be considered a wrapper around VirtualBox and configuration management software such as Chef and Puppet. Although written in Ruby, it is usable in other programming projects such as PHP, Python, Java, and C#.*
 
-### If you want to run with [Vagrant](http://vagrantup.com) (and we recommend), go to this page:
-[[[English] How to install and run Catarse]]
+- Check the tutorial: [[[English] How to install and run Catarse]]
 
-### General Content
+### If not, other topics you may be interested in:
 
-[[Getting started]]
+- [[Getting started]]
 
-[[Getting Started   english version]]
+- [[Getting Started   english version]]
 
-[[Configurations table]]
+- [[Configurations table]]
 
-[[System Wide Configurations]]
+- [[System Wide Configurations]]
 
-[[Project's Life Cycle]]
+- [[Project's Life Cycle]]
 
-[[Installing Catarse on Ubuntu 12.04 VMWare]]
+- [[Installing Catarse on Ubuntu 12.04 VMWare]]
 
-[[Heroku Needed Plugins]]
+- [[Heroku Needed Plugins]]
 
-[[Translating to English]]
+- [[Translating to English]]
 
-[[Roadmap]]
+- [[Roadmap]]
 
-[[Sites using Catarse]]
+- [[Sites using Catarse]]
 
-[[FAQ]]
+- [[FAQ]]
