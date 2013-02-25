@@ -2,7 +2,7 @@
 *Here you'll find the resources needed to start developing your crowdfunding platform.*
 
 
-### If you want to run with [Vagrant](http://vagrantup.com) (and we recommend):
+### If you want to run using [Vagrant](http://vagrantup.com) (and we recommend):
 - *Vagrant is open-source software for creating and configuring virtual development environments. It can be considered a wrapper around VirtualBox and configuration management software such as Chef and Puppet. Although written in Ruby, it is usable in other programming projects such as PHP, Python, Java, and C#.*
 
 - Check the tutorial: [[[English] How to install and run Catarse]]
