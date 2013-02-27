@@ -1,9 +1,11 @@
 These are the currently used variables in the configurations table
 
 ## E-Mail configurations
-* mailee: mailee api url
+* mailchimp_api_key: mailchimp api key
+* mailchimp_list_id: mailchimp list id
 
-* sendgrid: sendgrid key
+* sendgrid_user_name: sendgrid username
+* sendgrid: sendgrid password
 
 ## Payment configurations
 * paypal_username: paypal username
