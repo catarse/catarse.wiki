@@ -2,9 +2,11 @@ These are the currently used variables in the configurations table
 
 ## E-Mail configurations
 * mailchimp_api_key: mailchimp api key
+
 * mailchimp_list_id: mailchimp list id
 
 * sendgrid_user_name: sendgrid username
+
 * sendgrid: sendgrid password
 
 ## Payment configurations
