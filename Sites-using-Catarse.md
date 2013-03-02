@@ -26,6 +26,8 @@
 
 * UrabanKIT: http://urbank.it/en
 
+* Nobleza Obliga: http://noblezaobliga.com
+
 ### Previously (or not actually) using Catarse
 
 * We The Trees: http://www.wethetrees.com/ - did initially use catarse, but now powered by non-opensource crowdfundhq.com, written with sinatra - jdaviescoates
