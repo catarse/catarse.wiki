@@ -157,7 +157,7 @@ type:`\q`
 `Ctrl-x` and Enter to save and exit  
 
 * Add the following to the top of the spec/spec_helper.rb file:  
-`require 'shoulda`   
+`require 'shoulda'`   
 
 * Update the Catarse Gem bundle:  
 `bundle update`  
