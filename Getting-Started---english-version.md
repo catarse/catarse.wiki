@@ -16,7 +16,7 @@ In the next lines i'll show a short how-to about installing and running the proj
 I'd like to thank Daniel Weinmann, one of the developers, for his patience in solving the doubts that i had during the installation and testing process; a big part of this post is due to him.
 
 First of all you gotta clone the project with git:
-`-$ git clone https://github.com/danielweinmann/catarse.git`
+`-$ git clone https://github.com/catarse/catarse.git`
 
 Good. Now that the system is in your machine, let's make it run.
 The app is developed with Ruby, using Rails and PostgreSQL as the database, só you gotta have those platforms already installed in your machine to run the system.
@@ -96,4 +96,3 @@ To mark the project as active, just check the Visível (Visible), Recomendado(Re
 With that done, the project will be available to the users:
 
 I think that's all for now. I'd like to thank Softa for releasing the system to the community, because i'm sure that having it as a starting point will be very helpful to those wishing to implement this kind of system. And i'd like to thank Daniel for the tips which made this post possible, and i wish i can contribute to the project somehow.
-
