@@ -14,6 +14,8 @@
 
 ### Required tools
 + [**Vagrant**](http://docs.vagrantup.com/v2/installation/index.html), a development environments builder ;
++ [**Vagrant-vbguest**](https://github.com/dotless-de/vagrant-vbguest/blob/master/Readme.md), a Vagrant plugin which automatically installs the host's VirtualBox Guest Additions on the guest system. ;
++ [**Librarian-Chef**](http://docs.vagrantup.com/v2/installation/index.html), a bundler for your Chef-based infrastructure repositories ;
 + [**VirtualBox**](https://www.virtualbox.org/wiki/Downloads), a tool to manage and create [**virtual machines**](http://en.wikipedia.org/wiki/Virtual_machine) ;
 + [**Ruby**](http://www.ruby-lang.org/en/) including [**RubyGems**](http://rubygems.org/pages/download) ;
 + [**git**](http://git-scm.com/), a distributed version control system, that you obviously know, and use if your read this on Github wiki... for Windows, use [mysysgit](http://code.google.com/p/msysgit/downloads/list) that provide git commands in your terminal (used by Vagrant) ;
@@ -34,11 +36,11 @@ Inside your working directory,
 
 - Enter the directory that was just created by git `cd catarse/`.
 
-### 2. Add some gems with Vagrant
+### 2. Add some tools to your VM
 
 Inside the `catarse/` directory,
-- `vagrant gem install librarian`
-- Gem to keep the VM shared connection updated : `vagrant gem install vagrant-vbguest`
+- Add apt, nodejs... and much more (see the [Cheffile](https://github.com/catarse/catarse/blob/master/Cheffile) : `librarian-chef install`
+- `gem install vagrant-vbguest`
 
 ### 3. Make Vagrant build the VirtualBox VM according to settings in catarse sources
 
