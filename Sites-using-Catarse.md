@@ -14,6 +14,8 @@
 
 ### Worldwide
 
+* KrowdKidz: http://www.krowdkidz.com/
+
 * Neighbor.ly: http://www.neighbor.ly/
 
 * MedStartr: http://www.medstartr.com/
