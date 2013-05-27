@@ -30,3 +30,5 @@
 - [[Sites using Catarse]]
 
 - [[FAQ]]
+
+- [[Fixing the "No route matches {:controller= "omniauth_callbacks"..." error after db:migrate]]
