@@ -5,7 +5,7 @@ You just need to run rake db:seed to add the OauthProvider entry for facebook an
 
 --------------
 
-On a side note, if you run rake db:migrate and get the error below, dont worry it's caused by the rails initiation and will not affect the migration. 
+On a side note, if you run rake db:migrate and get the error below, dont worry, it's caused by the rails initiation and will not affect the migration. 
 
 > 'PG::Error: ERROR:  relation "oauth_providers" does not exist
 >LINE 5:              WHERE a.attrelid = '"oauth_providers"'::regclas...
