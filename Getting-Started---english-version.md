@@ -96,3 +96,7 @@ To mark the project as active, just check the Visível (Visible), Recomendado(Re
 With that done, the project will be available to the users:
 
 I think that's all for now. I'd like to thank Softa for releasing the system to the community, because i'm sure that having it as a starting point will be very helpful to those wishing to implement this kind of system. And i'd like to thank Daniel for the tips which made this post possible, and i wish i can contribute to the project somehow.
+
+Ubuntu users should install the following packages before doing bundle install:
+    sudo apt-get install postgresql postgresql-contrib libcurl4-openssl-dev libpq-dev libmagickwand-dev
+
