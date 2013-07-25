@@ -15,7 +15,7 @@
 ### Required tools
 + [**Vagrant**](http://docs.vagrantup.com/v2/installation/index.html), a development environments builder ;
 + [**Vagrant-vbguest**](https://github.com/dotless-de/vagrant-vbguest/blob/master/Readme.md), a Vagrant plugin which automatically installs the host's VirtualBox Guest Additions on the guest system. ;
-+ [**Librarian-Chef**](http://docs.vagrantup.com/v2/installation/index.html), a bundler for your Chef-based infrastructure repositories ;
++ [**Librarian-Chef**](https://github.com/applicationsonline/librarian-chef), a bundler for your Chef-based infrastructure repositories ;
 + [**VirtualBox**](https://www.virtualbox.org/wiki/Downloads), a tool to manage and create [**virtual machines**](http://en.wikipedia.org/wiki/Virtual_machine) ;
 + [**Ruby**](http://www.ruby-lang.org/en/) including [**RubyGems**](http://rubygems.org/pages/download) ;
 + [**git**](http://git-scm.com/), a distributed version control system, that you obviously know, and use if your read this on Github wiki... for Windows, use [mysysgit](http://code.google.com/p/msysgit/downloads/list) that provide git commands in your terminal (used by Vagrant) ;
@@ -67,7 +67,7 @@ From your vagrant directory, once setup is done,
 
 ### Access your VM in console through ssh to run your tests (or others)
 
-- If you need to run tests or others, run `vagrant ssh` and then `cd vagrant/` to enter the Catarse directory on the Virtual Machine. On windows you'll need **Putty** for this.
+- If you need to run tests or others, run `vagrant ssh` and then `cd /vagrant` to enter the Catarse directory on the Virtual Machine. On windows you'll need **Putty** for this.
 
 ***
 
