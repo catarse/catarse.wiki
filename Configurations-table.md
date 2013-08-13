@@ -5,6 +5,7 @@ These are the currently used variables in the configurations table
 
 ### Platform
 * company_name: the name of the platform's company. It will sign all system emails and be used all over to reference the platform
+* email_contact: your contact email address. It will be displayed for people to contact you
 * email_system: your system email address. It will send all system emails
 * email_payments: your payment email address. It will receive refund requests and other payment related emails
 * email_projects your projects email address. It will receive project related emails
@@ -26,6 +27,7 @@ These are the currently used variables in the configurations table
 * uservoice_key: your UserVoice key, used for the widget
 * uservoice_sso_key: your UserVoice SSO key
 * uservoice_secret_gadget: ??
+* support_forum: Your full UserVoice forum URL (or any other URL for support)
 
 ### Mailchimp
 * mailchimp_url: your Mailchimp URL for newsletter subscribe form. It has to be the full URL for a Mailchimp form integration
@@ -35,3 +37,4 @@ These are the currently used variables in the configurations table
 
 ### Amazon AWS
 * aws_access_key: your AWS access key, for upload's storage
+* aws_bucket: your AWS bucket, for upload's storage
