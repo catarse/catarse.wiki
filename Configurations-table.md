@@ -13,8 +13,8 @@ These are the currently used variables in the configurations table
 * base_domain: the hostname of your platform, without protocol. 'catarse.me' is an example
 * base_url: the domain of your platform, with protocol. 'http://catarse.me' is an example
 * host: the hostname of your platform. This will be used only for Rails's default_url_options on production environment (why not use base_domain I don't know :D)
-* blog_url: your blog URL
-* secure_review_host: ??
+* secure_review_host: your host for SSL connections. 'secure.catarse.me' is an example
+* blog_url: your blog URL. It will be used both for showing a link to your blog and for fetching posts via RSS2
 
 ### Twitter
 * twitter_username: your Twitter username, without @. 'catarse_' is an example
@@ -27,7 +27,7 @@ These are the currently used variables in the configurations table
 * uservoice_subdomain: your UserVoice subdomain
 * uservoice_key: your UserVoice key, used for the widget
 * uservoice_sso_key: your UserVoice SSO key
-* uservoice_secret_gadget: ??
+* uservoice_secret_gadget: your UserVoice secret for displaying gadget (??)
 * support_forum: Your full UserVoice forum URL (or any other URL for support)
 
 ### Mailchimp
@@ -44,3 +44,6 @@ These are the currently used variables in the configurations table
 ### Sendgrid
 * sendgrid_user_name: your Sendgrid SMTP username
 * sendgrid: your Sendgrid SMTP password
+
+### Google Calendar
+* google_api_key: your Google API key
