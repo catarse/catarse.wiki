@@ -1,5 +1,8 @@
 These are the currently used variables in the configurations table
 
+## Database configurations
+* timezone: full PostgreSQL timezone name, as in 'America/Sao_Paulo'
+
 ## E-Mail configurations
 * mailchimp_api_key: mailchimp api key
 
