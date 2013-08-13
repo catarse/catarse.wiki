@@ -4,20 +4,34 @@ These are the currently used variables in the configurations table
 * timezone: full PostgreSQL timezone name, as in 'America/Sao_Paulo'
 
 ### Platform
-* company_name: the name of the platform's company. It will sign all system emails
+* company_name: the name of the platform's company. It will sign all system emails and be used all over to reference the platform
 * email_system: your system email address. It will send all system emails
 * email_payments: your payment email address. It will receive refund requests and other payment related emails
 * email_projects your projects email address. It will receive project related emails
 * catarse_fee: the fee that goes to you the platform, in float. 13% would be stored as '0.13'
 * base_domain: the hostname of your platform, without protocol. 'catarse.me' is an example
 * base_url: the domain of your platform, with protocol. 'http://catarse.me' is an example
+* blog_url: your blog URL
 * secure_review_host: ??
+
+### Twitter
+* twitter_username: your Twitter username, without @. 'catarse_' is an example
+
+### Facebook
+* facebook_app_id: your app_id on Facebook. It will be used for fb metatags
+* facebook_url: your Facebook page URL. It will be used for like box
 
 ### UserVoice
 * uservoice_subdomain: your UserVoice subdomain
+* uservoice_key: your UserVoice key, used for the widget
 * uservoice_sso_key: your UserVoice SSO key
 * uservoice_secret_gadget: ??
 
 ### Mailchimp
+* mailchimp_url: your Mailchimp URL for newsletter subscribe form. It has to be the full URL for a Mailchimp form integration
 * mailchimp_list_id: your Mailchimp list_id to sync newsletter subscribers
-* 
+* mailchimp_successful_projects_list: your Mailchimp list_id to sync subscribers to successful projects emails
+* mailchimp_failed_projects_list: your Mailchimp list_id to sync subscribers to failed projects emails
+
+### Amazon AWS
+* aws_access_key: your AWS access key, for upload's storage
