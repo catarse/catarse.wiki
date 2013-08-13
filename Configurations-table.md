@@ -47,5 +47,8 @@ These are the currently used variables in the configurations table
 * sendgrid_user_name: your Sendgrid SMTP username
 * sendgrid: your Sendgrid SMTP password
 
+### Google Analytics
+* google_analytics_id: your Google Analytics id
+
 ### Google Calendar
 * google_api_key: your Google API key
