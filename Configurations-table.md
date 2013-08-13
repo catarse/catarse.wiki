@@ -8,7 +8,8 @@ These are the currently used variables in the configurations table
 * email_contact: your contact email address. It will be displayed for people to contact you
 * email_system: your system email address. It will send all system emails
 * email_payments: your payment email address. It will receive refund requests and other payment related emails
-* email_projects your projects email address. It will receive project related emails
+* email_projects: your projects email address. It will receive project related emails
+* email_no_reply: a no-reply email address. 'no-reply@catarse.me' is an example. I don't think this is used, but it is on seeds.rb, so I did document it.
 * catarse_fee: the fee that goes to you the platform, in float. 13% would be stored as '0.13'
 * base_domain: the hostname of your platform, without protocol. 'catarse.me' is an example
 * base_url: the domain of your platform, with protocol. 'http://catarse.me' is an example
@@ -17,7 +18,7 @@ These are the currently used variables in the configurations table
 * blog_url: your blog URL. It will be used both for showing a link to your blog and for fetching posts via RSS2
 
 ### Twitter
-* twitter_username: your Twitter username, without @. 'catarse_' is an example
+* twitter_username: your Twitter username, without @. 'catarse' is an example
 
 ### Facebook
 * facebook_app_id: your app_id on Facebook. It will be used for fb metatags
