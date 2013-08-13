@@ -12,6 +12,7 @@ These are the currently used variables in the configurations table
 * catarse_fee: the fee that goes to you the platform, in float. 13% would be stored as '0.13'
 * base_domain: the hostname of your platform, without protocol. 'catarse.me' is an example
 * base_url: the domain of your platform, with protocol. 'http://catarse.me' is an example
+* host: the hostname of your platform. This will be used only for Rails's default_url_options on production environment (why not use base_domain I don't know :D)
 * blog_url: your blog URL
 * secure_review_host: ??
 
@@ -30,6 +31,7 @@ These are the currently used variables in the configurations table
 * support_forum: Your full UserVoice forum URL (or any other URL for support)
 
 ### Mailchimp
+* mailchimp_api_key: your Mailchimp API key
 * mailchimp_url: your Mailchimp URL for newsletter subscribe form. It has to be the full URL for a Mailchimp form integration
 * mailchimp_list_id: your Mailchimp list_id to sync newsletter subscribers
 * mailchimp_successful_projects_list: your Mailchimp list_id to sync subscribers to successful projects emails
@@ -38,3 +40,7 @@ These are the currently used variables in the configurations table
 ### Amazon AWS
 * aws_access_key: your AWS access key, for upload's storage
 * aws_bucket: your AWS bucket, for upload's storage
+
+### Sendgrid
+* sendgrid_user_name: your Sendgrid SMTP username
+* sendgrid: your Sendgrid SMTP password
