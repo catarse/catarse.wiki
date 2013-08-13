@@ -40,7 +40,8 @@ These are the currently used variables in the configurations table
 
 ### Amazon AWS
 * aws_access_key: your AWS access key, for upload's storage
-* aws_bucket: your AWS bucket, for upload's storage
+* aws_secret_key: your AWS secrete key
+* aws_bucket: your AWS bucket
 
 ### Sendgrid
 * sendgrid_user_name: your Sendgrid SMTP username
