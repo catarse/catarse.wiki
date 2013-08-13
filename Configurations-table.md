@@ -1,31 +1,14 @@
 These are the currently used variables in the configurations table
 
-## Database configurations
+## Database
 * timezone: full PostgreSQL timezone name, as in 'America/Sao_Paulo'
 
-## E-Mail configurations
-* mailchimp_api_key: mailchimp api key
+## Platform
+* catarse_fee: the fee that goes to you the platform, in float. 13% would be stored as '0.13'
+* base_domain: the domain of your platform, without protocol. 'catarse.me' is na example
+* secure_review_host: ??
 
-* mailchimp_list_id: mailchimp list id
-
-* sendgrid_user_name: sendgrid username
-
-* sendgrid: sendgrid password
-
-## Payment configurations
-* paypal_username: paypal username
-
-* paypal_password: paypal password
-
-* paypal_signature: paypal signature
-
-* moip_token: moip token
-
-* moip_key: moip key
-
-## Amazon S3
-* aws_access_key: S3 access key
-
-* aws_secret_key: S3 secret key
-
-* aws_bucket: S3 bucket name
+## UserVoice
+* uservoice_subdomain: your UserVoice subdomain
+* uservoice_sso_key: your UserVoice SSO key
+* uservoice_secret_gadget: ??
