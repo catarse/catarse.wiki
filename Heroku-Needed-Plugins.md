@@ -1,19 +1,22 @@
 This are the plugins needed to set and configure on Heroku to run Catarse.
 
-[Cron](https://devcenter.heroku.com/articles/cron)- Used to run rake.cron everyday to check not finished projects but marked with can_finish.  
+### Required plugins
 
-[Sendgrid](https://devcenter.heroku.com/articles/sendgrid) - Used for transactions emails (OLD Version).
+[Heroku Postgres](https://devcenter.heroku.com/categories/heroku-postgres)
 
-[Redis to go] (https://addons.heroku.com/redistogo) - Used for transactions emails. To use this on heroku, one should have at least a worker. After the worker and redis are configured run: bundle exec sidekiq.
+[Heroku Scheduler Standard](https://devcenter.heroku.com/articles/scheduler)
+
+[New Relic Standard](https://devcenter.heroku.com/articles/newrelic)
+
+[PG Backups Auto - One month retention](https://devcenter.heroku.com/articles/pgbackups)
+
+[Redis to go] (https://addons.heroku.com/redistogo) - Used for transactions emails. To use this on heroku, one should have at least 1 worker.
 
 [ZerigoDNS](https://devcenter.heroku.com/articles/zerigo_dns) - For domain name handling.
 or [Custom Domains configuration](https://devcenter.heroku.com/articles/custom-domains) (not really a plugin) 
 
-[Memcache](https://addons.heroku.com/memcache) - Memcache daemon, necessary to run Catarse on Heroku.
+### Optional plugins
 
+[Papertrail Choklad](https://devcenter.heroku.com/articles/papertrail)
 
-
-
-
-
-
+[SSL Endpoint](https://devcenter.heroku.com/articles/ssl-endpoint)
