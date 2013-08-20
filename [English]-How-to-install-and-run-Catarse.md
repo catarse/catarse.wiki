@@ -39,7 +39,7 @@ Inside your working directory,
 ### 2. Add some tools to your VM
 
 Inside the `catarse/` directory,
-- Add apt, nodejs... and much more (see the [Cheffile](https://github.com/catarse/catarse/blob/master/Cheffile) : `librarian-chef install`
+-`librarian-chef install` (Add apt, nodejs... and much more. See the [Cheffile](https://github.com/catarse/catarse/blob/master/Cheffile))
 - `gem install vagrant-vbguest`
 
 ### 3. Make Vagrant build the VirtualBox VM according to settings in catarse sources
