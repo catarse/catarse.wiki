@@ -50,5 +50,8 @@ These are the currently used variables in the configurations table
 ### Google Analytics
 * google_analytics_id: your Google Analytics id
 
+### Mixpanel
+* mixpanel_token: your Mixpanel token
+
 ### Google Calendar
 * google_api_key: your Google API key
