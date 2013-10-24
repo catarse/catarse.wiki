@@ -40,6 +40,7 @@ Inside your working directory,
 
 Inside the `catarse/` directory,
 
+- `gem install librarian-chef`
 - `librarian-chef install` (Add apt, nodejs... and much more. See the [Cheffile](https://github.com/catarse/catarse/blob/master/Cheffile))
 - `gem install vagrant-vbguest`
 
