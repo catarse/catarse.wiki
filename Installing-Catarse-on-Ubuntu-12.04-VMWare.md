@@ -108,7 +108,7 @@ Choose `cancel` for right now
 `gem install curb`  
 
 * Imagemagick and rmagick gem  
-`sudo aptitude install libmagickcore-dev graphicsmagick-libmagick-dev-compat libmagickwand-dev`  
+`sudo aptitude install libmagickwand-dev`  
 `gem install rmagick`  
 
 * Make sure that the previous gems installed correctly then create your bundle your Gems!      
