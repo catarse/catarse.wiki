@@ -8,12 +8,12 @@ You will want to re-start your Rails server and clear your browser cookies after
 
 There are several files that contain Portugese text. These will need to be translated by hand. They include:
 
-1. app/views/projects/backers/_anonymous_warning.pt.html.slim
-1. app/views/projects/backers/_back-text.pt.html.slim
-1. app/views/projects/_formatting_tips.pt.html.haml
-1. app/views/static/_guidelines_text.pt.html.haml
-1. app/views/static/_how_it_works.pt.html.haml
-1. app/views/static/_more_tips.pt.html.haml
+1. app/views/projects/backers/\_anonymous\_warning.pt.html.slim
+1. app/views/projects/backers/\_back-text.pt.html.slim
+1. app/views/projects/\_formatting\_tips.pt.html.haml
+1. app/views/static/\_guidelines\_text.pt.html.haml
+1. app/views/static/\_how_it_works.pt.html.haml
+1. app/views/static/\_more\_tips.pt.html.haml
 1. app/views/static/faq.pt.html.haml
 1. app/views/static/privacy.pt.html.haml
 1. app/views/static/terms.pt.html.haml
