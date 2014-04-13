@@ -3,7 +3,7 @@ Deployment of a Catarse app to Heroku follows a similar path to local deployment
 1. Clone the Catarse repository (or fork it and clone your fork)
 1. Complete the steps for [local installation](https://github.com/catarse/catarse/wiki/Getting-started) [(english version)](https://github.com/danielweinmann/catarse/wiki/Getting-Started---english-version).
 1. Create a new Heroku instance with the [required plugins](https://github.com/catarse/catarse/wiki/Heroku-Needed-Plugins) installed.
-1. Comment out the following lines in `db/migrations/`:
+1. Comment out the following lines in `db/migrate/20121226120921_initial_schema.rb`:
 ```SQL
 COMMENT ON EXTENSION pg_trgm IS 'text similarity measurement and index searching based on trigrams';
 ```
