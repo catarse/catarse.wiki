@@ -1,4 +1,4 @@
-Deployment of a Catarse app to Heroku follows a similar path to local deployment, with a few major exceptions.
+Deployment of a Catarse app to Heroku requires a few tweaks to be successful.
 
 1. Clone the Catarse repository (or fork it and clone your fork)
 1. Complete the steps for [local installation](https://github.com/catarse/catarse/wiki/Getting-started) | [(english version)](https://github.com/danielweinmann/catarse/wiki/Getting-Started---english-version).
