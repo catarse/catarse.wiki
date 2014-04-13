@@ -17,7 +17,7 @@ Deployment of a Catarse app to Heroku follows a similar path to local deployment
 
     ```Ruby
       # Channels
-      constraints subdomain: /^(?!www|secure|test|local|hoodstarter-demo|hoodstarter-prod)(\w+)/ do
+      constraints subdomain: /^(?!www|secure|test|local)(\w+)/ do
     ```
 
 1. Set up a Git remote pointing to your instance, and push the code up. It should deploy, probably with errors about missing associations.
