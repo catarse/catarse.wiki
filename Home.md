@@ -21,6 +21,8 @@
 
 - [[Installing Catarse on Ubuntu 12.04 VMWare]]
 
+- [[Heroku Deployment Guide]]
+
 - [[Heroku Needed Plugins]]
 
 - [[Translating to English]]
