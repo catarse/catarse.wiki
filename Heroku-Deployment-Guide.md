@@ -3,16 +3,6 @@ Deployment of a Catarse app to Heroku requires a few tweaks to be successful.
 1. Clone the Catarse repository (or fork it and clone your fork)
 1. Complete the steps for [local installation](https://github.com/catarse/catarse/wiki/Getting-started) | [(english version)](https://github.com/danielweinmann/catarse/wiki/Getting-Started---english-version).
 1. Create a new Heroku instance with the [required plugins](https://github.com/catarse/catarse/wiki/Heroku-Needed-Plugins) installed.
-1. Comment out the following lines in `db/migrate/20121226120921_initial_schema.rb`:
-
-    ```SQL
-    COMMENT ON EXTENSION pg_trgm IS 'text similarity measurement and index searching based on trigrams';
-    ```
-
-    ```SQL
-    COMMENT ON EXTENSION unaccent IS 'text search dictionary that removes accents';
-    ```
-
 1. Add your heroku subdomain(s) to the following line in `config/routes.rb`
 
     ```Ruby
