@@ -47,17 +47,17 @@ _**NOTE: You need to know some linux commands and be familiar with Rails. Google
 * A notice will come up: **Do you wish to trust this .rvmrc file? (~/catarse/.rvmrc)**  
 Choose `cancel` for right now    
 
-* You are going to pdate the catarse gemset to use ruby 1.9.3  
+* You are going to pdate the catarse gemset to use ruby 2.1.0  
 `sudo nano .rvmrc`  
 
-* Inside the file, change the gemset from 1.9.2 to 1.9.3  
+* Inside the file, change the gemset from 1.9.2 to 2.1.0
 `Ctrl-x and enter` to save and exit  
 
 * Create Catarse Gemset:  
 `rvm gemset create catarse`  
 
-* Use the new 1.9.3 gemset  
-`rvm use 1.9.3@catarse`  
+* Use the new 2.1.0 gemset  
+`rvm use 2.1.0@catarse`  
 
 ### The Postgresql Database  
 * You're going to clone the database settings file  
