@@ -8,9 +8,9 @@
 
 
 ## A - Prerequisites check-up
-**Make sure your environement includes following tools before next step.** If not yet, download, install and set them up.
+**Make sure your environment includes following tools before next step.** If not yet, download, install and set them up.
 
-> If you use MS Windows, [here is](http://zamboni.readthedocs.org/en/latest/topics/install-zamboni/vagrant-on-windows.html) a detailed install notice from an other project that share same prerequisites ; stop after Vagrant installation -do not install zamboni-; and restart your computer before next step.
+> If you use MS Windows, [here is](http://olympia.readthedocs.org/en/stable/topics/install-zamboni/vagrant-on-windows.html) a detailed install notice from an other project that share same prerequisites ; stop after Vagrant installation -do not install zamboni-; and restart your computer before next step.
 
 ### Required tools
 + [**Vagrant**](http://docs.vagrantup.com/v2/installation/index.html), a development environments builder ;
