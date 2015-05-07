@@ -13,7 +13,8 @@ $ admin = User.new({
 	name: 'my-admin-name',
 	email: 'my-admin@email.com',
 	password: 'my-admin-password',
-	password_confirmation: 'my-admin-password'
+	password_confirmation: 'my-admin-password',
+        admin: true
 })
 
 $ admin.save
