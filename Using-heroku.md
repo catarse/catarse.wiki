@@ -27,9 +27,10 @@ $ heroku addons:create scheduler:standard -a my-catarse-app
 
 optional:
 $ heroku addons:create papertrail -a my-catarse-app
-$ heroku addons:create ssl:endpoint -a my-catarse-app (for SSL; paid service)
+$ heroku addons:create ssl:endpoint -a my-catarse-app 
+(^ for SSL, paid service)
 ```
-for more dependencies take a look on [required plugins](https://github.com/catarse/catarse/wiki/Heroku-Needed-Plugins)
+for documentation on the dependencies take a look on [required plugins](https://github.com/catarse/catarse/wiki/Heroku-Needed-Plugins)
 
 ###### deploying
 ```
