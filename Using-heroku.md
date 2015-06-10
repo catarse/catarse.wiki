@@ -21,7 +21,7 @@ heroku create will add a heroku origin into local repository
 $ heroku addons:create heroku-postgresql -a my-catarse-app
 $ heroku addons:create pgbackups -a my-catarse-app
 $ heroku addons:create redistogo -a my-catarse-app
-$ heroku addons:create newrelic:stark -a my-catarse-app
+$ heroku addons:create newrelic -a my-catarse-app
 $ heroku addons:create zerigo_dns -a my-catarse-app
 $ heroku addons:create scheduler:standard -a my-catarse-app
 
