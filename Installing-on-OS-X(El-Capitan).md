@@ -7,7 +7,7 @@ Follow the steps bellow to install Catarse from a fresh OS X install.
 
     `$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”`
 
-* Install Postgres via homebrew
+* Install Postgres with homebrew
 
     `$ brew install postgres`
 
