@@ -9,6 +9,8 @@
 
 ### If not, other topics you may be interested in:
 
+- [[Installing-on-OS-X(El-Capitan)]]
+
 - [[Getting started]]
 
 - [[Getting Started   english version]]
