@@ -52,6 +52,7 @@ Follow the steps bellow to install Catarse from a fresh OS X install.
     `$ psql catarse_development`
 
     `create role postgres with superuser login;`
+
     `create role anonymous nologin;`
 * Run migrations
 
