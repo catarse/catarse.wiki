@@ -36,6 +36,9 @@ Follow the steps bellow to install Catarse from a fresh OS X install.
     `$ npm install -g bower`
 
     `$ sudo gem update —system`
+
+    `$ brew install redis`
+
 * Inside catarse directory run
 
     `$ npm install`
