@@ -39,6 +39,8 @@ Follow the steps bellow to install Catarse from a fresh OS X install.
 
     `$ brew install redis`
 
+    `$ brew install imagemagick`
+
 * Inside catarse directory run
 
     `$ npm install`
