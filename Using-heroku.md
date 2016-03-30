@@ -18,10 +18,10 @@ heroku create will add a heroku origin into local repository
 ###### put basic dependency add-ons
 
 ```
-$ heroku addons:create pgbackups -a my-catarse-app
 $ heroku addons:create redistogo -a my-catarse-app
 $ heroku addons:create newrelic -a my-catarse-app
 $ heroku addons:create zerigo_dns -a my-catarse-app
+$ heroku addons:create scheduler:standard -a my-catarse-app
 
 optional:
 $ heroku addons:create papertrail -a my-catarse-app
