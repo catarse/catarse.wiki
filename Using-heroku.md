@@ -30,8 +30,12 @@ $ heroku addons:create ssl:endpoint -a my-catarse-app
 ```
 for documentation on the dependencies take a look on [required plugins](https://github.com/catarse/catarse/wiki/Heroku-Needed-Plugins)
 
+###### database
+Prefer use RDS because Heroku Postgres does not allow create roles.
+
 ###### deploying
 ```
+$ heroku buildpacks:set https://github.com/heroku/heroku-buildpack-multi.git -a my-catarse-app
 $ git push heroku master
 $ heroku run rake db:migrate -a my-catarse-app
 $ heroku run rake db:seed -a my-catarse-app
