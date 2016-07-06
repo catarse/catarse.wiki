@@ -168,12 +168,12 @@ type:`\q`
 * Seed your database, Catarse uses the `db/seeds.rb` file to bootstrap the categories and notification types. To create your own categories go ahead and change this file. After that you can run:  
 `bundle exec rake db:seed`  
 
-* Install Bower Components
+* Install Bower Components:
 `bower install`
 
 * Save your work  
 `git add .`  
-`git commit -am "Catarse starting config"  
+`git commit -am "Catarse starting config"`
 
 * \(outdated\) : Start the Catarse application 
  \(outdated\) `bundle exec unicorn -p 3000`  
