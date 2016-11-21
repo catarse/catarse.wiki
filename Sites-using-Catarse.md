@@ -2,6 +2,8 @@
 
 * Catarse: http://catarse.me
 
+* Entropia Coletiva: https://www.entropiacoletiva.com/pt
+
 * Vamos Agir: http://www.vamosagir.com
 
 * Koper: http://www.koper.com.br
