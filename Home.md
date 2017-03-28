@@ -8,6 +8,7 @@
 - Check the tutorial: [[[English] How to install and run Catarse]]
 
 ### If not, other topics you may be interested in:
+- [[Install on Centos7 (minimal)]]
 
 - [[Installing-on-OS-X(El-Capitan)]]
 
