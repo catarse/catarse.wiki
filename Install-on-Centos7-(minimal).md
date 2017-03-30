@@ -83,7 +83,8 @@ Go to [Catarse](https://github.com/catarse/catarse/) repository and click on **F
 **Install gems**\
 `bundle config build.pg --with-pg-config=/usr/pgsql-9.4/bin/pg_config`\
 `bundle install`\
-`bower install`
+`bower install`\
+`rake db:create db:migrate db:seed`
 
 **Configure DB API server**\
 `bundle exec rails console`\
