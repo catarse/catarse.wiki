@@ -45,7 +45,6 @@
 `sudo yum install postgresql94-server postgresql94-contrib postgresql94-devel`
 
 `sudo /usr/pgsql-9.4/bin/postgresql94-setup initdb`\
-`sudo vi /var/lib/pgsql/9.4/data/pg_hba.conf #-> change local/all method from peer/ident to md5`\
 `sudo systemctl enable postgresql-9.4`\
 `sudo systemctl start postgresql-9.4`
 
@@ -64,6 +63,9 @@
 `\password postgres`\
 `* insert password twice`\
 `\q`
+
+`sudo vi /var/lib/pgsql/9.4/data/pg_hba.conf #-> change local/all method from peer/ident to md5`\
+`sudo systemctl restart postgresql-9.4`
 
 **Git-Clone Catarse**\
 `cd ~`
