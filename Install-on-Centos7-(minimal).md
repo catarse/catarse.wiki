@@ -94,7 +94,8 @@ Go to [Catarse](https://github.com/catarse/catarse/) repository and click on **F
 *^ Modify key!
 
 **Instal PostgreREST**\
-`wget https:////github.com/begriffs/postgrest/releases/download/v0.3.2.0/postgrest-0.3.2.0-centos.tar.xz`\
+`cd ..`\
+`wget https://github.com/begriffs/postgrest/releases/download/v0.3.2.0/postgrest-0.3.2.0-centos.tar.xz`\
 `tar xf postgrest-0.3.2.0-centos.tar.xz`\
 `./postgrest`\
 ^ Test executable\
