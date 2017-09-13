@@ -4,15 +4,10 @@
 
 * Entropia Coletiva: https://www.entropiacoletiva.com/pt
 
-* Vamos Agir: http://www.vamosagir.com
-
-* Koper: http://www.koper.com.br
-
-* Impulso: http://www.impulso.org.br
+* Juntos.com.vc: http://www.juntos.com.vc
 
 * Nos.vc: http://www.nos.vc
 
-* Fomente Cultura: http://www.fomentecultura.com.br
 
 ### Worldwide
 
