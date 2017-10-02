@@ -45,6 +45,8 @@ CatarseSettings[:sendgrid] = "sendgrid key"
 
 Then open the file "catarse/app/config/initializers/sendgrid.rb", and change the user_name.
 
+## Analytics
+
 [Google Analytics](http://www.google.com/analytics/) - Site visits analysis
 
 To configure Google Analytics open the file "catarse/app/views/layouts/_analytics.html.slim", and
