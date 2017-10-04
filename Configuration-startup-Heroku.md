@@ -54,7 +54,7 @@ Create an account and add a project on airbrake.io and input the api-key for tha
 
 ### Memcache ###
 
-Run `heroku addons:add memcache` from your application directory
+Run `heroku addons:create memcachedcloud:30` from your application directory
 
 Test it out in the console(You might have to wait a minute or two for everything to kick in):
 `Rails.cache.write('color', 'red')`
