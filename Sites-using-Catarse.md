@@ -10,7 +10,7 @@
 
 
 ### Worldwide
-*OppoStarter: https://www.oppostarter.com
+* OppoStarter: https://www.oppostarter.com
 
 * 100% Project: https://www.100percentproject.org/ (Malaysia)
 
